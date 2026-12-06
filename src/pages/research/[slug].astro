@@ -1,0 +1,6 @@
+---
+import {renderResearch,getResearch} from '../../lib/render.mjs';
+export function getStaticPaths(){return getResearch().map(d=>({params:{slug:d.slug}}));}
+const page=renderResearch(Astro.params.slug,import.meta.env.BASE_URL);
+---
+<Fragment set:html={page}/>

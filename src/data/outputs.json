@@ -1,0 +1,13 @@
+{
+  "eyebrow": "Outputs & Dissemination",
+  "title": "Research Outputs & Dissemination",
+  "intro": "Follow NEMORE seminars, outreach activities and shared research resources as the project develops.",
+  "presentations_note": "Project seminars, conference talks, posters and public presentation materials will be collected here.",
+  "software_note": "Public repositories, simulation tools and demonstrators will be linked when released.",
+  "data_note": "Datasets, benchmark scenarios and supporting media will be shared when cleared for publication.",
+  "outreach_note": "Public lectures, demonstration materials, outreach activities and other communication initiatives will be documented here.",
+  "updates_note": "Project milestones, dissemination events and news are collected in the News & Events archive.",
+  "talk_title": "From Stochastic Planning to Safe and Resilient Autonomy: Learning and Control for Robotic Systems",
+  "talk_context": "ECE 290 Seminar · UC Santa Cruz · 16 November 2026",
+  "talk_description": "Research seminar covering MDP/MCTS-based planning, safety-critical reinforcement learning with Control Barrier Functions and real-time predictive safety, concluding with the NEMORE research vision."
+}

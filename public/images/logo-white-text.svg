@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="244" viewBox="0 0 1000 244" role="img" aria-label="NEMORE, N flight transition logo">
+    <title>NEMORE — Flight Transition</title>
+    <g transform="translate(16,11) scale(1.05)"><g>
+      <path d="M34 162 V46 C34 41 38 37 43 37 H69 L151 119 V37 H187 V162 H158 L70 76 V162 Z" fill="#FFFFFF" />
+      <path d="M11 170 C43 161 80 142 118 110 C154 81 183 49 204 21" fill="none" stroke="#BEDE62" stroke-width="11.5" stroke-linecap="round" />
+      <path d="M13 167 C47 156 82 138 120 106 C153 79 177 51 199 28" fill="none" stroke="#E0EF91" stroke-width="3" stroke-linecap="round" opacity=".76" />
+      <g transform="translate(202,19) rotate(-22)" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+       <path d="M0 -10 V11 M-16 -9 L16 9 M-16 9 L16 -9"/><ellipse cx="0" cy="0" rx="4" ry="8" fill="#FFFFFF" stroke="none"/>
+       <ellipse cx="-16" cy="-9" rx="7" ry="2.3" fill="#FFFFFF" stroke="none"/><ellipse cx="16" cy="9" rx="7" ry="2.3" fill="#FFFFFF" stroke="none"/>
+       <ellipse cx="-16" cy="9" rx="7" ry="2.3" fill="#FFFFFF" stroke="none"/><ellipse cx="16" cy="-9" rx="7" ry="2.3" fill="#FFFFFF" stroke="none"/>
+      </g>
+    </g></g>
+    <text x="269" y="151" font-family="DejaVu Sans, Arial, sans-serif" font-weight="800" font-size="105" letter-spacing="7" fill="#FFFFFF">NEMORE</text>
+    </svg>

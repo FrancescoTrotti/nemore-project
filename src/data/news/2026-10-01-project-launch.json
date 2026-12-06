@@ -1,0 +1,10 @@
+{
+  "title": "NEMORE officially starts",
+  "date": "2026-10-01",
+  "category": "Project",
+  "excerpt": "NEMORE began on 1 October 2026, launching a three-year research programme on energy-aware aerial autonomy.",
+  "cover": "/images/news/project-launch.webp",
+  "published": true,
+  "body": "On 1 October 2026, NEMORE — Next-gen Energy-aware MOrphological Rotorcraft for Resilient Environmental Missions — officially began as a 36-month Marie Skłodowska-Curie Global Postdoctoral Fellowship.\n\nThe project investigates a quad-tiltrotor architecture and an integrated research programme connecting aircraft co-design, hybrid multi-mode control, energy regeneration and wind-adaptive autonomy. The goal is to develop more resilient, energy-efficient aerial systems for environmental monitoring and response missions.\n\nThe outgoing research phase is hosted at the University of California, Santa Cruz (October 2026–September 2028), with a return phase at the University of Bologna (October 2028–September 2029). The work will progress from modelling and control methodologies to simulation, integration and mission-oriented validation.",
+  "cover_caption": "Illustrative preliminary design sheet; not a completed prototype or validated final CAD model."
+}

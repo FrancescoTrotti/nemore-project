@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="950" viewBox="0 0 1600 950">
+ <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F9FBFB"/><stop offset=".66" stop-color="#E6EDF0"/><stop offset="1" stop-color="#CFDDE5"/></linearGradient>
+  <radialGradient id="fade"><stop stop-color="#FFFFFF" stop-opacity=".8"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="25" flood-color="#173549" flood-opacity=".11"/></filter>
+ </defs>
+ <rect width="1600" height="950" fill="url(#bg)"/><g stroke="#B6C4C9" opacity="0.3" stroke-width="1"><path d="M0 0V950"/><path d="M40 0V950"/><path d="M80 0V950"/><path d="M120 0V950"/><path d="M160 0V950"/><path d="M200 0V950"/><path d="M240 0V950"/><path d="M280 0V950"/><path d="M320 0V950"/><path d="M360 0V950"/><path d="M400 0V950"/><path d="M440 0V950"/><path d="M480 0V950"/><path d="M520 0V950"/><path d="M560 0V950"/><path d="M600 0V950"/><path d="M640 0V950"/><path d="M680 0V950"/><path d="M720 0V950"/><path d="M760 0V950"/><path d="M800 0V950"/><path d="M840 0V950"/><path d="M880 0V950"/><path d="M920 0V950"/><path d="M960 0V950"/><path d="M1000 0V950"/><path d="M1040 0V950"/><path d="M1080 0V950"/><path d="M1120 0V950"/><path d="M1160 0V950"/><path d="M1200 0V950"/><path d="M1240 0V950"/><path d="M1280 0V950"/><path d="M1320 0V950"/><path d="M1360 0V950"/><path d="M1400 0V950"/><path d="M1440 0V950"/><path d="M1480 0V950"/><path d="M1520 0V950"/><path d="M1560 0V950"/><path d="M1600 0V950"/><path d="M0 0H1600"/><path d="M0 40H1600"/><path d="M0 80H1600"/><path d="M0 120H1600"/><path d="M0 160H1600"/><path d="M0 200H1600"/><path d="M0 240H1600"/><path d="M0 280H1600"/><path d="M0 320H1600"/><path d="M0 360H1600"/><path d="M0 400H1600"/><path d="M0 440H1600"/><path d="M0 480H1600"/><path d="M0 520H1600"/><path d="M0 560H1600"/><path d="M0 600H1600"/><path d="M0 640H1600"/><path d="M0 680H1600"/><path d="M0 720H1600"/><path d="M0 760H1600"/><path d="M0 800H1600"/><path d="M0 840H1600"/><path d="M0 880H1600"/><path d="M0 920H1600"/></g>
+ <circle cx="1250" cy="220" r="560" fill="url(#fade)"/>
+ <g font-family="Arial,Helvetica,sans-serif" fill="#425666">
+  <text x="92" y="103" font-size="22" font-weight="700" letter-spacing="5">AIRFRAME · DESIGN EXPLORATION</text>
+  <text x="95" y="153" font-size="24" opacity=".8">Compact quad-tiltrotor / morphological studies</text>
+  <text x="1508" y="103" text-anchor="end" font-size="19" font-weight="700" letter-spacing="2">CONCEPT STUDY</text>
+ </g>
+ <rect x="190" y="188" width="1200" height="654" rx="26" fill="#FFFFFF" fill-opacity=".28" stroke="#AABDC8" stroke-width="2" filter="url(#shadow)"/>
+ <g transform="translate(790 511) scale(0.76) translate(-800 -525)" stroke-linecap="round" stroke-linejoin="round">
+      <g opacity=".27" fill="none" stroke="#6F93A4" stroke-width="2" stroke-dasharray="8 9">
+        <ellipse cx="800" cy="535" rx="530" ry="350"/><path d="M270 525 H1330 M800 185 V875"/>
+      </g>
+      <g fill="#EAF3F5" fill-opacity=".84" stroke="#29465A" stroke-width="5">
+        <!-- Main front wing with ailerons -->
+        <path d="M747 470 Q595 446 325 464 L298 486 L718 535 L747 520 Z"/>
+        <path d="M853 470 Q1005 446 1275 464 L1302 486 L882 535 L853 520 Z"/>
+        <!-- Rear horizontal wing and elevators -->
+        <path d="M758 696 L425 708 L400 736 L759 749 Z"/>
+        <path d="M842 696 L1175 708 L1200 736 L841 749 Z"/>
+        <!-- Fuselage -->
+        <path d="M798 278 Q814 314 835 377 L864 462 Q881 511 863 598 L839 746 Q824 798 804 821 Q786 798 763 746 L737 598 Q718 511 736 462 L765 377 Q789 313 798 278 Z"/>
+      </g>
+      <g fill="none" stroke="#29465A" stroke-width="3" opacity=".72">
+        <path d="M315 494 L708 535 M1285 494 L892 535 M430 738 L745 748 M1170 738 L855 748"/>
+        <path d="M754 508 Q803 524 849 508 M760 567 Q800 587 844 567"/>
+        <path d="M799 330 L797 796 M779 390 Q801 414 820 390" stroke-dasharray="4 8"/>
+      </g>
+      <g stroke="#29465A" stroke-width="4" fill="#EAF3F5">
+        <!-- Rotor motor nacelles -->
+        <rect x="284" y="445" width="52" height="89" rx="16"/>
+        <rect x="1264" y="445" width="52" height="89" rx="16"/>
+        <rect x="394" y="688" width="52" height="87" rx="16"/>
+        <rect x="1154" y="688" width="52" height="87" rx="16"/>
+      </g>
+      <g fill="none" stroke="#29465A" stroke-width="4">
+        <!-- Four separate propeller discs -->
+        <ellipse cx="310" cy="475" rx="82" ry="49"/>
+        <ellipse cx="1290" cy="475" rx="82" ry="49"/>
+        <ellipse cx="420" cy="720" rx="80" ry="45"/>
+        <ellipse cx="1180" cy="720" rx="80" ry="45"/>
+        <path d="M237 475 H383 M310 431 V519 M1217 475 H1363 M1290 431 V519 M348 720 H492 M420 678 V762 M1108 720 H1252 M1180 678 V762" stroke-width="2.5"/>
+      </g>
+      <g fill="#6F93A4" stroke="none">
+        <circle cx="310" cy="475" r="9"/><circle cx="1290" cy="475" r="9"/><circle cx="420" cy="720" r="9"/><circle cx="1180" cy="720" r="9"/>
+      </g>
+      <path d="M803 817 L800 865" stroke="#29465A" stroke-width="4"/>
+      <g stroke="#6F93A4" stroke-width="2" fill="none" opacity=".6">
+        <path d="M233 410 Q272 390 305 407 M1310 409 Q1346 390 1379 411 M360 786 Q405 811 449 788 M1142 789 Q1187 811 1228 783"/>
+      </g>
+    </g>
+ <g fill="none" stroke="#7795A2" stroke-width="2.5">
+   <path d="M330 407 L178 323 H110"/><path d="M1080 445 L1390 348 H1510"/><path d="M1060 670 L1360 777 H1510"/>
+   <circle cx="330" cy="407" r="6" fill="#7795A2"/><circle cx="1080" cy="445" r="6" fill="#7795A2"/><circle cx="1060" cy="670" r="6" fill="#7795A2"/>
+ </g>
+ <g fill="#3C5868" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="600">
+   <text x="112" y="311">TILT UNITS</text>
+   <text x="1508" y="336" text-anchor="end">AIRFRAME</text>
+   <text x="1508" y="765" text-anchor="end">CONTROL SURFACES</text>
+ </g>
+ <g fill="#667C89" font-family="Arial,Helvetica,sans-serif" font-size="18">
+   <text x="93" y="898">ILLUSTRATIVE SCHEMATIC — NOT A FINAL VEHICLE CONFIGURATION</text>
+   <text x="1503" y="898" text-anchor="end">NEMORE · 2026–2029</text>
+ </g>
+</svg>

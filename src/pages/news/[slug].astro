@@ -1,0 +1,8 @@
+---
+import { getNews, renderArticle } from '../../lib/render.mjs';
+export async function getStaticPaths() {
+  return getNews().map((entry)=>({params:{slug:entry.slug}}));
+}
+const page = renderArticle(Astro.params.slug,import.meta.env.BASE_URL);
+---
+<Fragment set:html={page}/>

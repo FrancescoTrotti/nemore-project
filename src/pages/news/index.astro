@@ -1,0 +1,5 @@
+---
+import { renderNewsIndex } from '../../lib/render.mjs';
+const page = renderNewsIndex(import.meta.env.BASE_URL);
+---
+<Fragment set:html={page}/>

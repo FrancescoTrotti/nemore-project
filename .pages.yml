@@ -1,0 +1,148 @@
+# Pages CMS: https://app.pagescms.org — connect this GitHub repository.
+media:
+  input: public/images/uploads
+  output: /images/uploads
+  rename: true
+  categories: [image]
+content:
+  - name: homepage
+    label: Homepage text
+    type: file
+    path: src/data/site.json
+    format: json
+    fields:
+      - {name: project_name, label: Project name, type: string}
+      - {name: eyebrow, label: Hero eyebrow, type: string}
+      - {name: hero_heading, label: Hero headline, type: text}
+      - {name: hero_description, label: Hero summary, type: text}
+      - {name: research_heading, label: Research headline, type: text}
+      - {name: project_heading, label: Project headline, type: text}
+      - {name: project_description, label: Project summary, type: text}
+      - {name: applications_heading, label: Applications headline, type: text}
+      - {name: project_period, label: Official project dates, type: string}
+      - {name: grant_number, label: Grant number, type: string}
+      - {name: outgoing_host, label: Outgoing institution, type: string}
+      - {name: return_host, label: Return institution, type: string}
+      - {name: contact_email, label: Contact email (optional), type: string}
+      - {name: funding_statement, label: EU funding statement, type: text}
+      - {name: disclaimer, label: EU disclaimer, type: text}
+  - name: people
+    label: People & Institutions
+    type: file
+    path: src/data/people.json
+    format: json
+    fields:
+      - {name: eyebrow, label: Section label, type: string}
+      - {name: title, label: Page title, type: string}
+      - {name: intro, label: Introduction, type: text}
+      - {name: fellow_name, label: Fellow name, type: string}
+      - {name: fellow_role, label: Fellow role, type: string}
+      - {name: fellow_bio, label: Fellow description, type: text}
+      - {name: fellow_photo, label: Fellow photo (local image path), type: string}
+      - {name: fellow_profile_url, label: Fellow website, type: string}
+      - {name: outgoing_name, label: Outgoing institution, type: string}
+      - {name: outgoing_label, label: Outgoing dates, type: string}
+      - {name: outgoing_description, label: Outgoing description, type: text}
+      - {name: outgoing_department, label: Outgoing school / department, type: string}
+      - {name: return_name, label: Return institution, type: string}
+      - {name: return_label, label: Return dates, type: string}
+      - {name: return_description, label: Return description, type: text}
+      - {name: return_department, label: Return department, type: string}
+      - {name: supervisors_title, label: Supervisors heading, type: string}
+      - {name: supervisors_intro, label: Supervisors introduction, type: text}
+      - name: scientific_supervisors
+        label: Scientific Supervisors
+        type: object
+        list: true
+        fields:
+          - {name: name, label: Name, type: string}
+          - {name: role, label: Role, type: string}
+          - {name: affiliation, label: Affiliation, type: string}
+          - {name: expertise, label: Research area, type: string}
+          - {name: initials, label: Initials, type: string}
+          - {name: photo, label: Photo (local image path), type: string}
+          - {name: profile_url, label: External profile, type: string}
+      - {name: outgoing_photo, label: Outgoing photo URL, type: string}
+      - {name: outgoing_logo, label: Outgoing logo URL, type: string}
+      - {name: return_photo, label: Return photo URL, type: string}
+      - {name: return_logo, label: Return logo URL, type: string}
+      - {name: note, label: Approval note, type: text}
+  - name: publications
+    label: Publications
+    type: file
+    path: src/data/publications.json
+    format: json
+    fields:
+      - {name: eyebrow, label: Section label, type: string}
+      - {name: title, label: Page title, type: string}
+      - {name: intro, label: Introduction, type: text}
+      - {name: journal_note, label: Journal publications, type: text}
+      - {name: conference_note, label: Conference papers, type: text}
+      - {name: availability_note, label: Publication availability note, type: text}
+  - name: outputs
+    label: Outputs & Dissemination
+    type: file
+    path: src/data/outputs.json
+    format: json
+    fields:
+      - {name: eyebrow, label: Section label, type: string}
+      - {name: title, label: Page title, type: string}
+      - {name: intro, label: Introduction, type: text}
+      - {name: presentations_note, label: Presentations placeholder, type: text}
+      - {name: software_note, label: Software text, type: text}
+      - {name: data_note, label: Dataset text, type: text}
+      - {name: outreach_note, label: Dissemination text, type: text}
+      - {name: updates_note, label: News & Events text, type: text}
+      - {name: talk_title, label: Seminar title, type: string}
+      - {name: talk_context, label: Seminar details, type: string}
+      - {name: talk_description, label: Seminar description, type: text}
+  - name: research
+    label: Research pillars
+    type: collection
+    path: src/data/research
+    format: json
+    filename: '{primary}.json'
+    view:
+      primary: title
+    fields:
+      - {name: slug, label: Identifier (do not change), type: string, required: true}
+      - {name: title, label: Research title, type: string, required: true}
+      - {name: eyebrow, label: Section label, type: string}
+      - {name: summary, label: Summary, type: text}
+      - {name: intro, label: Introduction, type: text}
+      - {name: question, label: Key research question, type: text}
+      - {name: focus, label: Key focus areas, type: string, list: true}
+      - {name: status, label: Research status, type: text}
+      - name: technical
+        label: Scientific description and equation explanation
+        type: object
+        fields:
+          - {name: heading, label: Technical heading, type: string}
+          - {name: paragraph, label: Technical description, type: text}
+          - {name: formula, label: Formula short description, type: string}
+          - {name: meaning, label: Formula and notation explanation, type: text}
+          - {name: stages, label: Methodology blocks, type: string, list: true}
+  - name: news
+    label: News & Events
+    type: collection
+    path: src/data/news
+    format: json
+    filename: '{year}-{month}-{day}-{primary}.json'
+    view:
+      primary: title
+      sort: date
+      order: desc
+    fields:
+      - {name: title, label: Title, type: string, required: true}
+      - {name: date, label: Date, type: date, required: true}
+      - {name: category, label: Category, type: select, options: {values: [Project, Seminar, Conference, Publication, Outreach, Milestone]}}
+      - {name: excerpt, label: Homepage teaser, type: text, required: true}
+      - {name: cover, label: Cover image, type: image}
+      - {name: published, label: Published, type: boolean}
+      - {name: body, label: Article content, type: text}
+      - {name: event_time, label: Event time (optional), type: string}
+      - {name: event_location, label: Event location (optional), type: string}
+      - {name: event_hosts, label: Event hosts (optional), type: string}
+      - {name: external_url, label: Official event URL (optional), type: string}
+      - {name: external_label, label: Official link label (optional), type: string}
+      - {name: cover_caption, label: Image caption (optional), type: text}

@@ -1,0 +1,8 @@
+NEMORE V20 — Offline preview (SVG icon fix)
+
+1. Extract the entire ZIP archive.
+2. Open index.html with Firefox or Chrome.
+3. Follow the menu and Research Pillars to navigate all 13 pages.
+
+This release contains inline SVG icons and works without a web server.
+All content and visuals are otherwise identical to V19.

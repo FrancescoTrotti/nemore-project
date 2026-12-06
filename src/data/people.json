@@ -1,0 +1,45 @@
+{
+  "eyebrow": "People & Institutions",
+  "title": "The people and institutions behind NEMORE",
+  "intro": "NEMORE is a Marie Skłodowska-Curie Actions Global Postdoctoral Fellowship carried out through the University of Bologna and the University of California, Santa Cruz.",
+  "fellow_name": "Francesco Trotti",
+  "fellow_role": "MSCA Postdoctoral Fellow",
+  "fellow_bio": "Francesco Trotti develops mathematical methods for the modelling, optimization and control of autonomous systems. His research brings together nonlinear control, stochastic planning and safe autonomy, with NEMORE focusing on integrated aircraft co-design, energy-aware multimode flight and environmental resilience.",
+  "outgoing_name": "University of California, Santa Cruz",
+  "outgoing_label": "Outgoing host · October 2026 – September 2028",
+  "outgoing_description": "The 24-month outgoing phase develops the modelling and hybrid/energy-aware control foundations at the Baskin School of Engineering, Department of Electrical and Computer Engineering, with research activities connected to the Cyber-Physical Systems Research Center.",
+  "return_name": "University of Bologna",
+  "return_label": "Return host · October 2028 – September 2029",
+  "return_description": "The 12-month return phase supports integration, wind-adaptive autonomy, research validation and knowledge transfer through the Department of Electrical, Electronic and Information Engineering “Guglielmo Marconi” (DEI).",
+  "note": "",
+  "supervisors_title": "Scientific Supervisors",
+  "supervisors_intro": "Complementary scientific guidance in hybrid systems, nonlinear and adaptive control, and aerospace autonomy.",
+  "scientific_supervisors": [
+    {
+      "name": "Ricardo G. Sanfelice",
+      "role": "Scientific Supervisor",
+      "affiliation": "University of California, Santa Cruz",
+      "expertise": "Hybrid dynamical systems, nonlinear control and control-theoretic methods for multimode aerospace systems.",
+      "initials": "RS",
+      "photo": "images/person-ricardo.webp",
+      "profile_url": "https://hybrid.soe.ucsc.edu/"
+    },
+    {
+      "name": "Andrea Serrani",
+      "role": "Scientific Supervisor",
+      "affiliation": "University of Bologna",
+      "expertise": "Nonlinear, adaptive and geometric control, with applications to aerospace and autonomous systems.",
+      "initials": "AS",
+      "photo": "images/person-andrea.webp",
+      "profile_url": "https://www.unibo.it/sitoweb/andrea.serrani"
+    }
+  ],
+  "outgoing_photo": "images/institution-ucsc.webp",
+  "outgoing_logo": "https://upload.wikimedia.org/wikipedia/commons/7/74/UC_Santa_Cruz_logo.svg",
+  "return_photo": "images/institution-unibo.webp",
+  "return_logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Seal_of_the_University_of_Bologna.svg",
+  "fellow_photo": "images/person-francesco.webp",
+  "fellow_profile_url": "https://sites.google.com/view/francescotrotti/home",
+  "outgoing_department": "Baskin School of Engineering · Department of Electrical and Computer Engineering",
+  "return_department": "Department of Electrical, Electronic and Information Engineering “Guglielmo Marconi” (DEI)"
+}

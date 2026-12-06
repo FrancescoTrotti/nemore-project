@@ -1,0 +1,26 @@
+{
+  "slug": "regenerative-propulsion",
+  "title": "Regenerative Propulsion",
+  "eyebrow": "Research Pillar 03",
+  "summary": "Co-designing flight control and energy management with conditional in-flight recovery.",
+  "intro": "NEMORE proposes that selected propulsors may switch between producing thrust and harvesting energy when flight conditions allow. An energy manager evaluates propulsion–regeneration decisions jointly with flight dynamics, power limits and control allocation. The scientific objective is to assess whether energy recovery can contribute to mission endurance without degrading required flight performance or safety.",
+  "focus": [
+    "Electro-mechanical propulsion and battery energy balances",
+    "Feasibility of propulsion–regeneration switching",
+    "Power-constrained and energy-aware control allocation",
+    "Net-energy evaluation under realistic mission conditions"
+  ],
+  "question": "Under which physical and aerodynamic conditions can regenerative operation deliver a useful net-energy benefit?",
+  "status": "Regeneration is conditional; recovery efficiency and any endurance gains require physical validation.",
+  "technical": {
+    "heading": "Energy recovery coupled to physical flight constraints",
+    "paragraph": "Two of the independently tilting rotors are envisioned as potentially capable of propulsion or energy-harvesting operation. NEMORE studies an energy manager that coordinates these choices with flight dynamics, safety margins and control allocation. Since recovery may produce drag or reduce available thrust, the net balance must account for conversion losses, power limits and mission feasibility before any endurance benefit can be established.",
+    "formula": "Illustrative battery-energy balance with conditional regeneration.",
+    "meaning": "E_b is stored electrical energy; P_harv is recoverable input power in physically admissible regenerative operation; P_prop and P_aux are propulsion and auxiliary loads. eta_rec captures conversion efficiency. The equation is not a measured benefit.",
+    "stages": [
+      "Determine feasible recovery conditions",
+      "Coordinate energy and control allocation",
+      "Evaluate net energy over a mission"
+    ]
+  }
+}

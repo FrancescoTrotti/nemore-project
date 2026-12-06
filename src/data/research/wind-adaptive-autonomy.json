@@ -1,0 +1,26 @@
+{
+  "slug": "wind-adaptive-autonomy",
+  "title": "Wind-Adaptive Autonomy",
+  "eyebrow": "Research Pillar 04",
+  "summary": "Using estimated wind to shape autonomous references, route choices and energy-aware decisions.",
+  "intro": "Instead of relying solely on reactive disturbance rejection, NEMORE investigates an autonomy layer that estimates local wind and thermal currents and uses those estimates to adapt mission references, route choices and operational decisions. This layer interfaces with hybrid control and energy management while accounting for model uncertainty, achievable flight conditions and mission constraints.",
+  "focus": [
+    "Onboard wind and thermal-current estimation",
+    "Adaptive reference generation and mission planning",
+    "Wind-aware energy and mode decisions",
+    "Evaluation under changing wind and disturbance scenarios"
+  ],
+  "question": "How can environmental estimates improve mission decisions while preserving feasible, resilient flight?",
+  "status": "Wind estimation, adaptation and the benefits of predictive planning are research directions to be evaluated.",
+  "technical": {
+    "heading": "Environmental estimation as input to predictive autonomy",
+    "paragraph": "A wind-estimation layer informs adaptive reference generation and mission planning, allowing candidate routes or operating modes to be assessed against the estimated local flow field. The research investigates how anticipated wind and thermal currents can affect energy expenditure, tracking and mission coverage, while retaining constraints associated with aircraft dynamics and uncertainty.",
+    "formula": "Illustrative wind estimation and mission-reference optimization.",
+    "meaning": "E denotes an online estimator, w_hat the estimated wind, r a mission/reference choice, and R_feas its feasible set. The optimization is a research template, not a deployed wind-adaptive planner.",
+    "stages": [
+      "Estimate local wind and thermal currents",
+      "Optimize feasible mission references",
+      "Feed decisions to the hybrid flight architecture"
+    ]
+  }
+}

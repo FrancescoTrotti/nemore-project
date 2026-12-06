@@ -1,0 +1,5 @@
+---
+import {renderProject} from '../../lib/render.mjs';
+const page=renderProject(import.meta.env.BASE_URL);
+---
+<Fragment set:html={page}/>

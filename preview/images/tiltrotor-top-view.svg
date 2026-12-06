@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" fill="none" role="img" aria-label="Conceptual top-view quad-tiltrotor airframe with four rotors">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#EAF7EC"/><stop offset="1" stop-color="#B5DAC5"/></linearGradient></defs>
+<g stroke="#0E6C51" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<!-- wing and tilting nacelle arms -->
+<path d="M143 112 55 93v16l91 39M157 112l88-19v16l-91 39" fill="url(#g)"/>
+<path d="M142 188 54 208v-16l94-43M158 188l88 20v-16l-94-43" fill="url(#g)"/>
+<!-- primary surfaces -->
+<path d="M142 104 28 141l-8 20 122-8 16-6 122 14-8-20-114-37" fill="url(#g)"/>
+<path d="M137 225 83 255 82 269l65-13 6-8 65 21-1-14-57-30" fill="url(#g)"/>
+<!-- airframe streamlined main body -->
+<path d="M150 25C128 50 133 82 136 108L134 196C134 229 140 252 150 276c10-24 16-47 16-80l-2-88c3-26 8-58-14-83Z" fill="#F7FCF7" stroke-width="3.4"/>
+<path d="M144 65Q150 48 156 65L159 108 141 108Z" fill="#D0EBDE" stroke-width="2"/>
+<path d="M150 25V47M150 141v105M136 199h28M145 248l5 28 5-28" stroke-width="1.7"/>
+<!-- independent rotor nacelles -->
+<rect x="34" y="78" width="25" height="56" rx="11" fill="#E5F4E8"/><rect x="241" y="78" width="25" height="56" rx="11" fill="#E5F4E8"/>
+<rect x="34" y="175" width="25" height="56" rx="11" fill="#E5F4E8"/><rect x="241" y="175" width="25" height="56" rx="11" fill="#E5F4E8"/>
+<!-- rotors in top-view -->
+<g stroke="#167B59" stroke-width="2.5">
+<ellipse cx="46.5" cy="106" rx="42" ry="9" fill="#E5F4E8" fill-opacity=".58"/>
+<ellipse cx="253.5" cy="106" rx="42" ry="9" fill="#E5F4E8" fill-opacity=".58"/>
+<ellipse cx="46.5" cy="203" rx="42" ry="9" fill="#E5F4E8" fill-opacity=".58"/>
+<ellipse cx="253.5" cy="203" rx="42" ry="9" fill="#E5F4E8" fill-opacity=".58"/>
+<path d="M46.5 88v36m207-36v36m-207 61v36m207-36v36" stroke-width="1.4"/>
+</g>
+<circle cx="46.5" cy="106" r="4" fill="#0A604A"/><circle cx="253.5" cy="106" r="4" fill="#0A604A"/><circle cx="46.5" cy="203" r="4" fill="#0A604A"/><circle cx="253.5" cy="203" r="4" fill="#0A604A"/>
+</g>
+</svg>

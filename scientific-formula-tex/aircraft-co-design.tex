@@ -1,0 +1,13 @@
+\documentclass[border=8pt]{standalone}
+\usepackage{amsmath,amssymb,amsfonts,xcolor}
+\color[HTML]{102A50}
+\begin{document}
+\(\displaystyle 
+\begin{aligned}
+ \min_{d,\,\mathbf{x},\,\mathbf{u}}\quad& J_{\mathrm{mission}}(d,\mathbf{x},\mathbf{u})\\
+ \mathrm{s.t.}\quad&\dot x_k=f_{\sigma_k}(x_k,u_k;d),\\
+ &(d,\mathbf{x},\mathbf{u})\in\mathcal F_{\mathrm{trim}}\cap\mathcal F_{\mathrm{transition}}\\
+ &\qquad\cap\mathcal F_{\mathrm{authority}}\cap\mathcal F_{\mathrm{energy}}.
+\end{aligned}
+\)
+\end{document}

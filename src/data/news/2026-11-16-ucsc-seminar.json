@@ -1,0 +1,18 @@
+{
+  "title": "ECE 290 Seminar: From Stochastic Planning to Safe and Resilient Autonomy",
+  "date": "2026-11-16",
+  "category": "Seminar",
+  "excerpt": "At UC Santa Cruz, Francesco Trotti presented research on stochastic planning, safety-critical learning and robotic autonomy, concluding with NEMORE.",
+  "cover": "/images/news/ucsc-seminar-flyer.webp",
+  "published": true,
+  "body": "On 16 November 2026, Francesco Trotti delivered the ECE 290 seminar “From Stochastic Planning to Safe and Resilient Autonomy: Learning and Control for Robotic Systems” at the University of California, Santa Cruz. The seminar explored how planning, learning and feedback control can be combined to develop reliable robotic systems operating in uncertain and dynamic environments.\n\nThe presentation began with model-based decision-making using Markov Decision Processes and Monte Carlo Tree Search, including applications to autonomous aircraft guidance, constrained optimal control and planning under uncertainty. It then examined safe reinforcement learning, focusing on the integration of Control Barrier Functions with learning-based policies to support safety while reducing unnecessary intervention.\n\nA further part addressed the computational challenges of predictive safety, collision avoidance and real-time robotic operation. The final part introduced NEMORE, a Marie Skłodowska-Curie Postdoctoral Fellowship project investigating quad-tiltrotor design, hybrid multi-mode control, energy-regenerative actuation and wind-adaptive autonomy for resilient environmental missions. The talk closed with open research questions across hybrid systems, optimization, learning and control.\n\nThe seminar was hosted by Professors Zhicong Yu and Ricardo Sanfelice in the Department of Electrical and Computer Engineering at UCSC, as part of the ECE 290 seminar series.",
+  "event_time": "10:40–11:45 AM PST",
+  "event_location": "Engineering 2, Room E2-194 · UC Santa Cruz",
+  "event_hosts": "Prof. Zhicong Yu & Prof. Ricardo Sanfelice",
+  "external_url": "https://events.ucsc.edu/event/ece-290-seminar-from-stochastic-planning-to-safe-and-resilient-autonomy-learning-and-control-for-robotic-systems/",
+  "external_label": "View the official UCSC event announcement",
+  "cover_caption": "Official Fall 2026 Seminar Series flyer, Cyber-Physical Systems Research Center, UC Santa Cruz.",
+  "cover_alt": "Official UCSC Cyber-Physical Systems Research Center flyer for the 16 November 2026 ECE 290 seminar.",
+  "cover_type": "poster",
+  "flyer_url": "/images/news/ucsc-seminar-flyer-original.png"
+}

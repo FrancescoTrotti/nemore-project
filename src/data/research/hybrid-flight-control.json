@@ -1,0 +1,26 @@
+{
+  "slug": "hybrid-flight-control",
+  "title": "Hybrid Flight Control",
+  "eyebrow": "Research Pillar 02",
+  "summary": "Coordinating continuous aircraft dynamics, discrete flight modes and redundant actuators.",
+  "intro": "Hover, transition and cruise operate under different aerodynamic and actuation regimes. This pillar investigates a hybrid supervisory architecture that coordinates operating modes and their transitions with continuous flight control and constrained dynamic allocation. The central challenges are maintaining feasible trajectories, respecting actuator limits and developing formal stability and robustness guarantees.",
+  "focus": [
+    "Continuous dynamics and discrete mode transitions",
+    "Mode-dependent control and supervisor design",
+    "Dynamic allocation among tilting rotors and aerodynamic surfaces",
+    "Feasibility, safety and stability analysis"
+  ],
+  "question": "How can multimode flight be coordinated while keeping transitions feasible and commanded forces and moments achievable?",
+  "status": "Hybrid feedback guarantees are research objectives; no closed-loop theorem is claimed by this website.",
+  "technical": {
+    "heading": "Continuous flight dynamics and discrete operating modes",
+    "paragraph": "This pillar investigates supervisory switching between rotor-borne, transitional and wing-borne flight while respecting mode-dependent dynamics and allocation constraints. Hybrid control provides a mathematical language for mode transitions; constrained allocation translates desired forces and moments into commands for a redundant collection of rotors, tilt mechanisms and aerodynamic surfaces. Formal closed-loop guarantees are an objective of the research, not a completed outcome.",
+    "formula": "Illustrative hybrid flow, mode update and attainable control set.",
+    "meaning": "x denotes the continuous plant state, sigma the discrete flight mode, Gamma an illustrative supervisory update rule, and B_sigma U_sigma the attainable generalized-force set. The expression does not specify or certify a final controller.",
+    "stages": [
+      "Supervise mode-dependent flight",
+      "Generate continuous tracking commands",
+      "Allocate attainable actuator effort"
+    ]
+  }
+}

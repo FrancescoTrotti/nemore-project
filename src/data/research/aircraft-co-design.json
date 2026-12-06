@@ -1,0 +1,26 @@
+{
+  "slug": "aircraft-co-design",
+  "title": "Aircraft Co-design",
+  "eyebrow": "Research Pillar 01",
+  "summary": "Control-aware optimization of aircraft morphology, dynamics and physical feasibility across flight regimes.",
+  "intro": "NEMORE investigates aircraft design as a coupled physical and control-feasibility problem. Geometry, aerodynamic surfaces, propulsion, independent rotor tilting, actuator dynamics and energy limits are evaluated together. Candidate configurations are screened against hover and cruise trim, continuous transition feasibility and attainable force/moment authority; increasingly detailed models are used to refine uncertain assessments.",
+  "focus": [
+    "Geometry, propulsion and aerodynamic design variables",
+    "Full mechanical, actuator and energy-aware models",
+    "Trim, transition and control-authority feasibility",
+    "Multi-fidelity assessment and feedback-guided refinement"
+  ],
+  "question": "Which aircraft morphologies can satisfy a multimode environmental mission while remaining physically feasible and controllable?",
+  "status": "Scientific formulation shown here is an illustrative co-design problem, not a completed optimization result.",
+  "technical": {
+    "heading": "Mission-driven morphology and physical feasibility",
+    "paragraph": "The design decision d encompasses the aircraft geometry, aerodynamic surfaces, actuator placement, tilting mechanisms and propulsion parameters. For candidate morphologies, NEMORE studies physically admissible phase-wise flight trajectories, including hover and cruise trim, continuous transitions, available control authority and energy limitations. The target is a mission-driven optimization informed by multi-fidelity physical models and feasibility evidence, without assuming a fixed external feedback law.",
+    "formula": "Constrained multimode co-design optimization over morphology and mission trajectories.",
+    "meaning": "d: fixed aircraft-design variables; x_k and u_k: phase-wise states and actuator inputs; sigma_k: operating mode. The feasible sets summarize trim, transitions, actuation/control authority and energy constraints. A feasible physical mission is not, by itself, a proof of stability for an externally selected feedback controller.",
+    "stages": [
+      "Model morphology and full physical dynamics",
+      "Test trim, transition and authority feasibility",
+      "Refine geometry using fidelity-aware evidence"
+    ]
+  }
+}
