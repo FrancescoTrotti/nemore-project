@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve, basename } from 'node:path';
-const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../');
+const root = process.cwd();
 const read = (path) => readFileSync(resolve(root, path), 'utf8');
 const escape = (input) => String(input ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const normalizeBase = (base='/') => base.endsWith('/') ? base : base+'/';
